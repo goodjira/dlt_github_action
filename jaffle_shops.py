@@ -40,7 +40,7 @@ pipeline = dlt.pipeline(
   pipeline_name="jaffle_shops",
   destination="duckdb",
   dataset_name="jaffle",
-  dev_mode=True
+  dev_mode=False
 )
 
 load_info = pipeline.run(jaffle_shops_data_with_parallel())
